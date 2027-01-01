@@ -3,7 +3,7 @@
 
 # Radar framework agent · bảng so sánh
 
-Dữ liệu duyệt: **2026-10-14** · số liệu registry: **2026-10-14** · 19 framework + 18 công cụ hỗ trợ. Cách đọc và quy trình cập nhật: [README](../README.md).
+Dữ liệu duyệt: **2026-10-14** · số liệu registry: **2027-01-01** · 19 framework + 18 công cụ hỗ trợ. Cách đọc và quy trình cập nhật: [README](../README.md).
 
 ## 1. Radar
 
@@ -48,25 +48,25 @@ Major/12 tháng = số lần lên major trong 12 tháng trước ngày snapshot 
 
 | Framework | Gói | Phiên bản | Phát hành | Major/12 tháng | Giấy phép (registry) | Sao GitHub | Cờ |
 |---|---|---|---|---|---|---|---|
-| Agno + AgentOS | `agno` | `3.1.3` | 2026-10-12 | 1 | Apache Software License | — | — |
-| LangGraph | `langgraph` | `1.2.15` | 2026-10-12 | 1 | MIT | — | — |
-| Pydantic AI | `pydantic-ai-slim` | `2.56.0` | 2026-10-13 | 1 | MIT | — | — |
-| Microsoft Agent Framework | `agent-framework` | `1.21.0` | 2026-10-08 | 0 | MIT License | — | — |
-| Google Agent Development Kit (ADK) | `google-adk` | `2.12.0` | 2026-10-13 | 1 | Apache Software License | — | — |
-| OpenAI Agents SDK | `openai-agents` | `0.23.1` | 2026-10-02 | 0 (0.x) | MIT | — | — |
-| Claude Agent SDK | `claude-agent-sdk` | `0.2.166` | 2026-10-14 | 0 (0.x) | MIT License | — | — |
-| Strands Agents (AWS) | `strands-agents` | `1.60.0` | 2026-10-12 | 0 | Apache Software License | — | — |
-| CrewAI | `crewai` | `1.15.28` | 2026-10-14 | 1 | không khai báo | — | — |
-| LlamaIndex (Agents / Workflows) | `llama-index-core` | `0.14.25` | 2026-09-21 | 0 (0.x) | MIT | — | — |
-| Haystack (deepset) | `haystack-ai` | `3.3.0` | 2026-10-01 | 1 | Apache-2.0 | — | — |
-| DSPy | `dspy` | `3.4.1` | 2026-10-12 | 0 | MIT License | — | — |
-| Mastra | `@mastra/core` | `1.77.0` | 2026-10-14 | 1 | Apache-2.0 | — | — |
-| Vercel AI SDK | `ai` | `7.0.140` | 2026-10-14 | 2 | Apache-2.0 | — | — |
-| AG2 (nhánh cộng đồng của AutoGen 0.2) | `ag2` | `1.1.2` | 2026-10-03 | 1 | Apache-2.0 | — | — |
-| AutoGen (Microsoft) / Semantic Kernel | `autogen-agentchat` | `0.7.5` | 2025-09-30 | 0 (0.x) | MIT License | — | ⚠ autogen-agentchat không phát hành 379 ngày |
-| smolagents (Hugging Face) | `smolagents` | `1.26.0` | 2026-05-29 | 0 | không khai báo | — | — |
-| Hermes Agent (Nous Research) | `hermes-agent` | `0.19.0` | 2026-07-20 | 0 (0.x) | MIT | — | — |
-| Google Antigravity SDK | `google-antigravity` | `0.1.22` | 2026-10-13 | 0 (0.x) | Apache Software License | — | — |
+| Agno + AgentOS | `agno` | `3.3.7` | 2026-12-31 | 1 | Apache Software License | 43.7k | — |
+| LangGraph | `langgraph` | `1.3.6` | 2026-12-22 | 0 | MIT | 47.1k | — |
+| Pydantic AI | `pydantic-ai-slim` | `2.85.0` | 2026-12-28 | 1 | MIT | 22.0k | — |
+| Microsoft Agent Framework | `agent-framework` | `1.29.0` | 2026-12-18 | 0 | MIT License | 0.6k | — |
+| Google Agent Development Kit (ADK) | `google-adk` | `2.17.1` | 2026-12-17 | 1 | Apache Software License | 22.9k | — |
+| OpenAI Agents SDK | `openai-agents` | `0.30.0` | 2026-12-24 | 0 (0.x) | MIT | 31.7k | — |
+| Claude Agent SDK | `claude-agent-sdk` | `0.2.205` | 2026-12-24 | 0 (0.x) | MIT License | 8.9k | — |
+| Strands Agents (AWS) | `strands-agents` | `1.72.0` | 2026-12-31 | 0 | Apache Software License | 9.6k | — |
+| CrewAI | `crewai` | `1.15.56` | 2026-12-27 | 0 | không khai báo | 62.5k | — |
+| LlamaIndex (Agents / Workflows) | `llama-index-core` | `0.14.26` | 2026-11-13 | 0 (0.x) | MIT | 53.4k | — |
+| Haystack (deepset) | `haystack-ai` | `3.6.0` | 2026-12-10 | 1 | Apache-2.0 | 27.4k | — |
+| DSPy | `dspy` | `3.5.1` | 2026-12-18 | 0 | MIT License | 39.9k | — |
+| Mastra | `@mastra/core` | `1.91.0` | 2026-12-18 | 1 | Apache-2.0 | 30.4k | — |
+| Vercel AI SDK | `ai` | `7.1.23` | 2026-12-29 | 1 | Apache-2.0 | 28.8k | — |
+| AG2 (nhánh cộng đồng của AutoGen 0.2) | `ag2` | `1.4.5` | 2026-12-30 | 1 | Apache-2.0 | 5.2k | — |
+| AutoGen (Microsoft) / Semantic Kernel | `autogen-agentchat` | `0.7.5` | 2025-09-30 | 0 (0.x) | MIT License | 62.0k | ⚠ autogen-agentchat không phát hành 458 ngày<br>📦 repo đã archive |
+| smolagents (Hugging Face) | `smolagents` | `1.26.2` | 2026-12-24 | 0 | không khai báo | 31.1k | — |
+| Hermes Agent (Nous Research) | `hermes-agent` | `0.19.0` | 2026-07-20 | 0 (0.x) | MIT | 278.6k | — |
+| Google Antigravity SDK | `google-antigravity` | `0.1.24` | 2026-11-19 | 0 (0.x) | Apache Software License | 4.9k | — |
 
 ## 4. Từng framework
 
@@ -285,21 +285,21 @@ Major/12 tháng = số lần lên major trong 12 tháng trước ngày snapshot 
 
 | Công cụ | Lớp | Vòng | Gói | Phiên bản | Phát hành | Giấy phép (registry) | Ghi chú |
 |---|---|---|---|---|---|---|---|
-| MCP (Model Context Protocol) SDK | protocol | Adopt | `mcp` | `2.3.0` | 2026-10-02 | MIT License | Chuẩn nối tool/dữ liệu vào agent; bản Python 2.x (2026) |
-| A2A (Agent2Agent) SDK | protocol | Trial | `a2a-sdk` | `1.2.2` | 2026-10-05 | Apache-2.0 | Agent gọi agent qua mạng; 1.x từ 2026 |
-| AG-UI protocol | protocol | Adopt | `ag-ui-protocol` | `1.0.0` | 2026-09-17 | MIT | Agent ↔ giao diện, frontend tools; 1.0 (09/2026); dùng ở CMB-10 |
-| OpenTelemetry GenAI semantic conventions | protocol | Trial | `openinference-instrumentation` | `0.1.71` | 2026-10-07 | Apache-2.0 | Tên span invoke_agent / execute_tool; vẫn ở trạng thái Development — thuộc tính có thể đổi |
-| Langfuse | observability | Adopt | `langfuse` | `4.18.0` | 2026-10-14 | MIT | Trace + prompt + eval, MIT, tự host được; nhận OTel từ mọi framework |
-| Arize Phoenix | observability | Assess | `arize-phoenix` | `20.21.3` | 2026-10-14 | Elastic-2.0 | Trace + eval tốt; giấy phép Elastic-2.0 (không phải OSI) |
-| Pydantic Logfire | observability | Assess | `logfire` | `5.2.0` | 2026-10-13 | MIT | SDK MIT dựa trên OTel; backend là dịch vụ |
-| LangSmith | observability | Assess | `langsmith` | `0.14.8` | 2026-10-13 | MIT | Tốt nhất cho LangGraph; nền tảng thương mại |
-| MLflow Tracing | observability | Assess | `mlflow` | `3.17.1` | 2026-10-13 | Apache Software License | Apache-2.0; hợp khi đã dùng MLflow cho ML cổ điển |
-| OpenLLMetry (Traceloop) | observability | Assess | `traceloop-sdk` | `0.62.4` | 2026-09-29 | Apache-2.0 | Instrumentation OTel cho nhiều SDK LLM |
-| DeepEval | eval | Trial | `deepeval` | `4.2.8` | 2026-10-02 | Apache Software License | Metric agent (task completion, tool correctness) + LLM-as-judge, chạy như pytest |
-| Inspect AI (UK AISI) | eval | Trial | `inspect-ai` | `0.3.280` | 2026-10-14 | MIT License | Khung eval agent có sandbox, MIT; chấm quỹ đạo và kết quả |
-| Ragas | eval | Assess | `ragas` | `0.4.3` | 2026-01-13 | Apache License | Metric RAG; nhịp phát hành chậm (bản cuối 01/2026) |
-| Temporal | durable | Assess | `temporalio` | `1.34.0` | 2026-09-30 | MIT | Chạy bền cho luồng dài; tích hợp với Pydantic AI, OpenAI Agents SDK |
-| DBOS | durable | Assess | `dbos` | `3.2.0` | 2026-09-29 | MIT License | Chạy bền dựa trên PostgreSQL, nhẹ hơn Temporal |
+| MCP (Model Context Protocol) SDK | protocol | Adopt | `mcp` | `2.4.1` | 2026-12-23 | MIT License | Chuẩn nối tool/dữ liệu vào agent; bản Python 2.x (2026) |
+| A2A (Agent2Agent) SDK | protocol | Trial | `a2a-sdk` | `1.4.1` | 2026-12-08 | Apache-2.0 | Agent gọi agent qua mạng; 1.x từ 2026 |
+| AG-UI protocol | protocol | Adopt | `ag-ui-protocol` | `1.0.1` | 2026-12-28 | MIT | Agent ↔ giao diện, frontend tools; 1.0 (09/2026); dùng ở CMB-10 |
+| OpenTelemetry GenAI semantic conventions | protocol | Trial | `openinference-instrumentation` | `0.1.86` | 2026-12-11 | Apache-2.0 | Tên span invoke_agent / execute_tool; vẫn ở trạng thái Development — thuộc tính có thể đổi |
+| Langfuse | observability | Adopt | `langfuse` | `5.4.0` | 2026-12-29 | MIT | Trace + prompt + eval, MIT, tự host được; nhận OTel từ mọi framework |
+| Arize Phoenix | observability | Assess | `arize-phoenix` | `23.5.0` | 2026-12-29 | Elastic-2.0 | Trace + eval tốt; giấy phép Elastic-2.0 (không phải OSI) |
+| Pydantic Logfire | observability | Assess | `logfire` | `6.3.0` | 2026-12-19 | MIT | SDK MIT dựa trên OTel; backend là dịch vụ |
+| LangSmith | observability | Assess | `langsmith` | `0.18.5` | 2026-12-31 | MIT | Tốt nhất cho LangGraph; nền tảng thương mại |
+| MLflow Tracing | observability | Assess | `mlflow` | `3.19.0` | 2026-12-21 | Apache Software License | Apache-2.0; hợp khi đã dùng MLflow cho ML cổ điển |
+| OpenLLMetry (Traceloop) | observability | Assess | `traceloop-sdk` | `0.64.2` | 2026-12-22 | Apache-2.0 | Instrumentation OTel cho nhiều SDK LLM |
+| DeepEval | eval | Trial | `deepeval` | `4.3.7` | 2026-12-01 | Apache Software License | Metric agent (task completion, tool correctness) + LLM-as-judge, chạy như pytest |
+| Inspect AI (UK AISI) | eval | Trial | `inspect-ai` | `0.3.299` | 2026-12-29 | MIT License | Khung eval agent có sandbox, MIT; chấm quỹ đạo và kết quả |
+| Ragas | eval | Assess | `ragas` | `0.4.4` | 2026-11-14 | Apache License | Metric RAG; nhịp phát hành chậm (bản cuối 01/2026) |
+| Temporal | durable | Assess | `temporalio` | `1.38.0` | 2026-12-09 | MIT | Chạy bền cho luồng dài; tích hợp với Pydantic AI, OpenAI Agents SDK |
+| DBOS | durable | Assess | `dbos` | `3.9.0` | 2026-12-18 | MIT License | Chạy bền dựa trên PostgreSQL, nhẹ hơn Temporal |
 | Mem0 | memory | Assess | `mem0ai` | `2.2.1` | 2026-09-25 | Apache-2.0 | Bộ nhớ dài hạn cho agent |
 | Letta | memory | Assess | `letta` | `0.34.12` | 2026-10-12 | Apache-2.0 | Agent có bộ nhớ tự quản (MemGPT cũ) |
-| E2B | sandbox | Assess | `e2b` | `2.56.0` | 2026-10-13 | MIT | Sandbox cloud để agent chạy code an toàn |
+| E2B | sandbox | Assess | `e2b` | `2.68.1` | 2026-12-23 | MIT | Sandbox cloud để agent chạy code an toàn |
